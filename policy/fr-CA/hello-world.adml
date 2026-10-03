@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<policyDefinitionResources xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" revision="1.0" schemaVersion="1.0" xmlns="http://schemas.microsoft.com/GroupPolicy/2006/07/PolicyDefinitions">
+  <displayName>hello-world</displayName>
+  <description>Paramètres du programme quotidien hello-world.</description>
+  <resources>
+    <stringTable>
+      <string id="HelloWorld">hello-world</string>
+      <string id="SUPPORTED_1_23">hello-world 1.23.0 ou version ultérieure</string>
+      <string id="SUPPORTED_1_24">hello-world 1.24.0 ou version ultérieure</string>
+      <string id="SUPPORTED_1_25">hello-world 1.25.0 ou version ultérieure</string>
+      <string id="DisableSignInLauncher">Désactiver l'ouverture de hello-world à l'ouverture de session</string>
+      <string id="DisableSignInLauncher_Help">Si ce paramètre est activé, personne ne peut configurer hello-world pour qu'il s'ouvre seul à l'ouverture de session, le programme ne le propose jamais, et un lanceur activé auparavant est supprimé la prochaine fois que le programme s'ouvre.
+
+Si ce paramètre est désactivé ou non configuré, chaque personne peut activer ou désactiver l'ouverture à l'ouverture de session avec l'option 2 du menu.
+
+Le lanceur est une valeur nommée hello-world sous HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run.</string>
+      <string id="HideThoughtAndTip">Masquer la pensée et l'astuce du jour</string>
+      <string id="HideThoughtAndTip_Help">Si ce paramètre est activé, hello-world n'affiche ni la pensée du jour ni l'astuce à essayer. La question du plan et le menu fonctionnent toujours.
+
+Si ce paramètre est désactivé ou non configuré, chaque personne peut les masquer ou les afficher avec l'option 8 du menu.</string>
+      <string id="HideDaysInARow">Masquer le message des jours consécutifs</string>
+      <string id="HideDaysInARow_Help">Si ce paramètre est activé, hello-world n'affiche jamais le message qui compte combien de jours de suite quelqu'un l'a ouvert.
+
+Si ce paramètre est désactivé ou non configuré, le message n'apparaît que le 3e, le 7e et le 14e jour consécutif, puis tous les 30 jours, et chaque personne peut le masquer avec l'option 3 du menu.</string>
+      <string id="DisablePlans">Désactiver les plans</string>
+      <string id="DisablePlans_Help">Si ce paramètre est activé, hello-world ne demande pas de plan et n'en assure pas le suivi, et ne conserve ni texte de plan, ni plans terminés, ni nombre de plans faits. Le texte de plan déjà enregistré est supprimé la prochaine fois que chaque personne ouvre le programme. Le message d'accueil reste affiché, ainsi que la pensée et l'astuce, sauf si elles sont aussi masquées.
+
+Utilisez ce paramètre lorsque du texte de plan saisi dans un fichier local poserait un problème d'archivage ou de comité social et économique.
+
+Si ce paramètre est désactivé ou non configuré, chaque personne peut saisir un plan facultatif par jour.</string>
+      <string id="ForceEnglish">Toujours afficher hello-world en anglais</string>
+      <string id="ForceEnglish_Help">Si ce paramètre est activé, hello-world affiche ses écrans en anglais pour tout le monde.
+
+Si ce paramètre est désactivé ou non configuré, hello-world affiche ses écrans dans la langue d'affichage de Windows lorsqu'il en a une traduction, et en anglais sinon. docs/ENTERPRISE.md donne la liste des langues. Les mots de commande de chaque langue, comme fait et quitter, fonctionnent dans toutes les langues.
+
+Un fichier de contenu de l'organisation remplace les pensées et les astuces dans toutes les langues.</string>
+      <string id="SUPPORTED_1_28">hello-world 1.28.0 ou version ultérieure</string>
+      <string id="UseTextScreen">Ouvrir hello-world en écran texte</string>
+      <string id="UseTextScreen_Help">Si ce paramètre est activé, le raccourci du menu Démarrer ouvre hello-world en écran texte dans une fenêtre de console, comme les versions antérieures à 1.28, et le lanceur l'ouvre aussi ainsi à l'ouverture de session. Personne ne peut passer à la fenêtre.
+
+Si ce paramètre est désactivé ou non configuré, hello-world s'ouvre dans une fenêtre avec des boutons, et chaque personne peut passer à l'écran texte sous Options, ou avec l'option 9 du menu de l'écran texte. Si le lanceur est activé, la version fenêtre affiche une notification Windows à l'ouverture de session lorsqu'il y a un plan à suivre, au lieu de s'ouvrir.
+
+Utilisez ce paramètre lorsque les utilisateurs de lecteurs d'écran n'ont testé que l'écran texte, ou lorsque les notifications Windows ne sont pas souhaitées.</string>
+      <string id="SUPPORTED_1_31">hello-world 1.31.0 ou version ultérieure</string>
+      <string id="TurnOnReminder">Activer le rappel à la connexion pour tout le monde</string>
+      <string id="TurnOnReminder_Help">Si ce paramètre est activé, hello-world active son rappel pour chaque personne à sa prochaine ouverture, sauf si elle a déjà répondu à la question du rappel. Avec la fenêtre, le rappel est une notification Windows à la connexion lorsqu'il y a un plan à suivre ; avec l'écran texte, hello-world s'ouvre une fois par jour à la connexion. Chaque personne peut le désactiver sous Options ou avec l'option 2 du menu, et il reste désactivé.
+
+Si ce paramètre est désactivé ou non configuré, hello-world pose la question une fois à chaque personne.
+
+« Désactiver l'ouverture de hello-world à l'ouverture de session » l'emporte sur ce paramètre.</string>
+      <string id="SUPPORTED_1_32">hello-world 1.32.0 ou version ultérieure</string>
+      <string id="ReportUsage">Écrire des événements d'utilisation dans le journal</string>
+      <string id="ReportUsage_Help">Si ce paramètre est activé, hello-world écrit un événement dans le journal Application, source hello-world, événement 2000, chaque fois que quelqu'un l'ouvre, définit un plan ou en termine un : « hello-world: opened », « hello-world: plan set » ou « hello-world: plan finished ». Les événements ne contiennent aucun texte de plan et rien n'est envoyé sur le réseau ; votre propre collecte d'événements décide de leur destination.
+
+Si ce paramètre est désactivé ou non configuré, hello-world n'écrit aucun événement d'utilisation.</string>
+      <string id="LogErrors">Tenir un journal des erreurs</string>
+      <string id="LogErrors_Help">Si ce paramètre est activé, hello-world ajoute une ligne à errors.log dans le dossier de données de chaque personne quand quelque chose échoue : l'heure, la version, le type d'erreur et les lignes de hello.py concernées. Il ne contient aucun texte de plan et reste sous 100 Ko.
+
+Si ce paramètre est désactivé ou non configuré, hello-world ne tient pas de journal des erreurs.</string>
+      <string id="TimestampBackups">Nommer les copies d'un fichier endommagé par date et heure</string>
+      <string id="TimestampBackups_Help">Si ce paramètre est activé, un notes.json endommagé est mis de côté sous le nom notes.json.&lt;date-heure&gt;.bak au lieu de notes.json.bak, notes.json.bak2, etc.
+
+Si ce paramètre est désactivé ou non configuré, les copies sont numérotées.</string>
+      <string id="LeaveDamagedFile">Ne pas toucher un fichier endommagé quand personne n'est devant l'écran</string>
+      <string id="LeaveDamagedFile_Help">Si ce paramètre est activé, une exécution sans personne au clavier, comme celle de la connexion sans console, laisse un notes.json endommagé en place au lieu de le mettre de côté. La visite suivante avec quelqu'un devant l'écran le met de côté et le signale.
+
+Si ce paramètre est désactivé ou non configuré, un fichier endommagé est mis de côté dès qu'il est trouvé.</string>
+      <string id="MaxBackups">Garder au plus ce nombre de copies d'un fichier endommagé</string>
+      <string id="MaxBackups_Help">Si ce paramètre est activé, hello-world supprime les plus anciennes copies d'un notes.json endommagé au-delà de ce nombre avant d'en créer une nouvelle.
+
+Si ce paramètre est désactivé ou non configuré, toutes les copies sont gardées jusqu'à ce que la personne supprime tout.</string>
+      <string id="FeedbackAddress">Adresse pour les commentaires</string>
+      <string id="FeedbackAddress_Help">Si ce paramètre est activé, le menu Options de la fenêtre comporte « Envoyer un commentaire... », qui ouvre un nouveau courriel adressé à cette adresse dans le logiciel de courriel de la personne. hello-world n'envoie rien lui-même.
+
+Si ce paramètre est désactivé ou n'est pas configuré, aucun élément de commentaire n'apparaît.</string>
+    </stringTable>
+    <presentationTable>
+      <presentation id="FeedbackAddress">
+        <textBox refId="FeedbackAddress"><label>Adresse :</label></textBox>
+      </presentation>
+      <presentation id="MaxBackups">
+        <decimalTextBox refId="MaxBackups" defaultValue="5">Copies à garder :</decimalTextBox>
+      </presentation>
+    </presentationTable>
+  </resources>
+</policyDefinitionResources>

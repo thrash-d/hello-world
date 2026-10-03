@@ -31,7 +31,7 @@ Si ce paramètre est désactivé ou non configuré, chaque personne peut saisir 
       <string id="ForceEnglish">Toujours afficher hello-world en anglais</string>
       <string id="ForceEnglish_Help">Si ce paramètre est activé, hello-world affiche ses écrans en anglais pour tout le monde.
 
-Si ce paramètre est désactivé ou non configuré, hello-world affiche ses écrans en espagnol, français, portugais ou allemand lorsque la langue d'affichage de Windows est l'une d'elles, et en anglais sinon. Les mots de commande de chaque langue, comme fait et quitter, fonctionnent dans toutes les langues.
+Si ce paramètre est désactivé ou non configuré, hello-world affiche ses écrans dans la langue d'affichage de Windows lorsqu'il en a une traduction, et en anglais sinon. docs/ENTERPRISE.md donne la liste des langues. Les mots de commande de chaque langue, comme fait et quitter, fonctionnent dans toutes les langues.
 
 Un fichier de contenu de l'organisation remplace les pensées et les astuces dans toutes les langues.</string>
       <string id="SUPPORTED_1_28">hello-world 1.28.0 ou version ultérieure</string>
